@@ -1,0 +1,14 @@
+{
+  "employeeSearch": {
+    "existingEmployeeName": "Amelia",
+    "nonExistingEmployeeName": "Aljhghfxx"
+  },
+  "employeeFirstNameEmpty": {
+    "firstName": "",
+    "lastName": "Ahmed"
+  },
+  "newEmployee": {
+    "firstName": "Ahlam",
+    "lastName": "Fadhl"
+  }
+}
