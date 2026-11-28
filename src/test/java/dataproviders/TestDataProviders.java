@@ -1,58 +1,68 @@
 package dataproviders;
+import model.EmployeeData;
+import model.EmployeeSearchData;
+import model.UserData;
 import org.testng.annotations.DataProvider;
+import tools.jackson.core.type.TypeReference;
 import tools.jackson.databind.JsonNode;
 import utils.DataDriven;
 
-public class TestDataDriven {
-    private static final String LOGIN_FILE = "loginData.json";
-    private static final String EMPLOYEE_FILE = "employeeData.json";
+import java.util.ArrayList;
+import java.util.List;
 
-    @DataProvider(name = "validCredentials")
-    public static Object[][] validCredentials() {
-        JsonNode user = DataDriven.getNode(LOGIN_FILE, "validUser");
-        return new Object[][]{{
-                user.get("userName").asText(),
-                user.get("password").asText()
-        }};
+import static utils.DataDriven.*;
+
+public class TestDataProviders {
+
+    private static final String LOGIN_PATH = "testData/loginData.json";
+    private static final String EMPLOYEE_PATH = "testData/employeeData.json";
+    private static final String SIDEBAR_PATH = "testData/sidebarMenus.json";
+
+    @DataProvider(name = "getValidUser")
+    public static Object[][] getValidUser() {
+        UserData user = readObject(LOGIN_PATH, "validUser", UserData.class);
+        return new Object[][]{{user}};
     }
 
-    @DataProvider(name = "invalidCredentials")
-    public static Object[][] invalidCredentials() {
-        // Rename "inavlidUser" to "invalidUser" in loginData.json, or use "inavlidUser" here
-        JsonNode user = DataDriven.getNode(LOGIN_FILE, "invalidUser");
-        return new Object[][]{{
-                user.get("userName").asText(),
-                user.get("password").asText()
-        }};
+    @DataProvider(name = "getInvalidUser")
+    public static Object[][] getInvalidUser() {
+        // Matches "inavlidUser" in loginData.json; change to "invalidUser" if you fix the typo
+        UserData user = readObject(LOGIN_PATH, "inavlidUser", UserData.class);
+        return new Object[][]{{user}};
     }
 
-    @DataProvider(name = "existingEmployeeData")
-    public static Object[][] existingEmployeeData() {
-        String name = DataDriven.getNode(EMPLOYEE_FILE, "employeeSearch")
-                .get("existingEmployeeName").asText();
-        return new Object[][]{{name}};
+    @DataProvider(name = "getEmployeeSearch")
+    public static Object[][] getEmployeeSearch() {
+        EmployeeSearchData searchData = readObject(EMPLOYEE_PATH, "employeeSearch", EmployeeSearchData.class);
+        return new Object[][]{{searchData}};
     }
 
-    @DataProvider(name = "nonExistingEmployeeData")
-    public static Object[][] nonExistingEmployeeData() {
-        String name = DataDriven.getNode(EMPLOYEE_FILE, "employeeSearch")
-                .get("nonExistingEmployeeName").asText();
-        return new Object[][]{{name}};
+    @DataProvider(name = "getNewEmployee")
+    public static Object[][] getNewEmployee() {
+        EmployeeData employee = readObject(EMPLOYEE_PATH, "newEmployee", EmployeeData.class);
+        return new Object[][]{{employee}};
     }
 
-    @DataProvider(name = "newEmployeeData")
-    public static Object[][] newEmployeeData() {
-        JsonNode emp = DataDriven.getNode(EMPLOYEE_FILE, "newEmployee");
-        return new Object[][]{{
-                emp.get("firstName").asText(),
-                emp.get("lastName").asText()
-        }};
+    @DataProvider(name = "getEmployeeFirstNameEmpty")
+    public static Object[][] getEmployeeFirstNameEmpty() {
+        EmployeeData employee = readObject(EMPLOYEE_PATH, "employeeFirstNameEmpty", EmployeeData.class);
+        return new Object[][]{{employee}};
     }
 
-    @DataProvider(name = "invalidEmployeeData")
-    public static Object[][] invalidEmployeeData() {
-        JsonNode emp = DataDriven.getNode(EMPLOYEE_FILE, "employeeFirstNameEmpty");
-        return new Object[][]{{emp.get("lastName").asText()}};
+    @DataProvider(name = "getSidebarMenus")
+    public static Object[][] getSidebarMenus() {
+        JsonNode node = readTree(SIDEBAR_PATH).get("expectedSidebarMenus");
+        List<String> menus = new ArrayList<>();
+        for (JsonNode item : node) {
+            menus.add(item.asString());
+        }
+
+        return new Object[][]{{menus}};
+    }
+
+    // Direct helper for BaseTest
+    public static UserData getDefaultAdmin() {
+        return readObject(LOGIN_PATH, "validUser", UserData.class);
     }
 
 }

@@ -1,22 +1,19 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
-<Configuration status="WARN">
-
+<Configuration status="INFO">
     <Appenders>
-        <File name="FileLogger"
-              fileName="target/logs/automation.log"
-              append="true">
-
-            <PatternLayout
-                    pattern="%d{yyyy-MM-dd HH:mm:ss} [%p] %c - %m%n"/>
-
+        <!-- Console Appender -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %c{1} - %msg%n"/>
+        </Console>
+        <!-- File Appender (Logs stored in logs/application.log) -->
+        <File name="File" fileName="logs/application.log" append="true">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %c{1} - %msg%n"/>
         </File>
     </Appenders>
-
     <Loggers>
         <Root level="info">
-            <AppenderRef ref="FileLogger"/>
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="File"/>
         </Root>
     </Loggers>
-
 </Configuration>

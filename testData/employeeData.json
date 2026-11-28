@@ -1,6 +1,6 @@
 {
   "employeeSearch": {
-    "existingEmployeeName": "Amelia",
+    "existingEmployeeName": "Test",
     "nonExistingEmployeeName": "Aljhghfxx"
   },
   "employeeFirstNameEmpty": {
@@ -8,7 +8,7 @@
     "lastName": "Ahmed"
   },
   "newEmployee": {
-    "firstName": "Ahlam",
-    "lastName": "Fadhl"
+    "firstName": "Mariam",
+    "lastName": "Ali"
   }
 }

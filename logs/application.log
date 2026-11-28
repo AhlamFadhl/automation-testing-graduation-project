@@ -1,0 +1,575 @@
+2026-11-29 00:06:06 [main] INFO  Log - Test Suite Starts Now!
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 005a2d84-d530-4175-a746-04a7d37b36c6-result.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 01547922-9684-43b4-b377-2e8ebea7cbff-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 01a007ad-bc90-42ee-8828-793590080ef6-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 0eeb98e7-09f9-4653-a3e9-e1353190f212-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 0fb3d0be-edaa-4333-9f2f-12ac1d564f75-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 1588f026-b04f-4ee9-a663-994a112ee352-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 1ab15a85-ab32-474b-ac1d-447841ea36d5-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 1b1b790f-61b2-4cc1-8e15-3182a65f2053-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 1e138f20-4f93-4b61-b51f-b177cefcf316-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 1f35b8c0-ae01-4ef9-a7a8-f0c134950483-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 21288ff8-9207-425d-8d2b-6b3266f4a7df-result.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 2e8db8ba-0802-43ea-a249-a53e32432911-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 31dc517d-cdb5-430c-a6a5-8400d5f26fa9-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 3aef606c-fa5b-478e-85a0-5d308490dd56-result.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 3f335890-4c24-45ba-9927-0f7606a193b1-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 46252d4d-912c-475b-980e-21bdcdbfa79f-result.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 482f77e9-99cd-4e57-9bec-b5aa52ecefec-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 48af6cce-f1ab-4927-90d9-b9a8e590d9cf-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 54d53b86-48d7-49d4-9a0c-2ef9fdc347fe-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 5d570c6f-4691-458a-9405-ec2a28d3a7a4-result.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 5dcedc91-d9aa-4b85-9bfc-f4d889ce1401-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 67830e60-f9ec-4797-ba12-23d2dd1319c0-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 68fdd667-af2c-4c12-8e1c-283e98d3d6d8-result.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 6e8fbeaa-6b90-4664-99fc-1e4dad78086f-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 77c7696e-592d-403a-bc0c-6cbc33d040fb-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 7865e48d-c872-4b6f-a90e-7011e193d1fd-result.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 7a072fa3-6ba5-4703-82f4-4824d93eeb92-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 7ce2e20d-0d65-4ee1-acab-f5b82d6eeba7-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 842698a2-84e5-4fee-b62a-7f1f4f2064fd-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 846beed0-6197-43de-b9f6-9990c79ec8ea-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 88645c39-ca31-4c89-ade7-6fda850228b9-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 93d01c4a-3f43-4821-bfd7-eff26446a12b-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: 9adddb06-6de8-4cfc-88e5-eb53a8fdf242-result.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: a095f3a2-8486-4832-a9ee-5ef972f1546f-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: a100ad3a-91fb-49df-8821-0eb33dca3f97-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: ae0dff02-cfe9-4d01-a5b2-1ff49288955b-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: b33ff459-7e9e-4c86-924c-d7ff12225b01-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: be1ee653-2b0a-45cc-98c3-cf0db8954bc5-result.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: c1726c64-f3a5-4dba-9d7c-117109601850-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: c53bca38-9ab5-41eb-bf42-c9aad637ee21-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: c9fe8a97-bdbd-4c17-ad96-487ae581084b-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: d304ce27-4a4a-4044-8659-33208ae4901c-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: da7a77a5-8fc0-409b-a1f4-5d68b8bced0d-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: dd6c244b-c64f-4be4-b42f-e80e46033c19-result.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: e20e2a25-eac6-441b-b1af-c86fecb4d637-result.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: e5a96b43-566f-46c2-b2d8-943f7d11e657-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: e690fcf6-7670-4aea-9f38-dfbe4ce8194e-container.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: f79ee68f-7a51-4cc6-ac8a-5a776e64cdc5-result.json
+2026-11-29 00:06:06 [main] INFO  Log - Deleted: ffdebb58-8400-4664-87a9-e1ffb5a8a452-container.json
+2026-11-29 00:06:23 [TestNG-tests-1] INFO  Log - STARTED:tests.LoginTests.empltyFieldsLogin
+2026-11-29 00:06:23 [TestNG-tests-2] INFO  Log - STARTED:tests.PimTests.searchForExistingEmployee
+2026-11-29 00:06:23 [TestNG-tests-1] INFO  Log - Enter UserName 
+2026-11-29 00:06:23 [TestNG-tests-2] INFO  Log - Enter UserName Admin
+2026-11-29 00:06:23 [TestNG-tests-3] INFO  Log - STARTED:tests.AddEmployeeTest.OpenAddEmployee
+2026-11-29 00:06:23 [TestNG-tests-3] INFO  Log - Enter UserName Admin
+2026-11-29 00:06:24 [TestNG-tests-1] INFO  Log - Enter Password 
+2026-11-29 00:06:24 [TestNG-tests-2] INFO  Log - Enter Password admin123
+2026-11-29 00:06:24 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:06:24 [TestNG-tests-2] INFO  Log - Click login Button
+2026-11-29 00:06:24 [TestNG-tests-1] INFO  Log - PASSED: empltyFieldsLogin
+2026-11-29 00:06:24 [TestNG-tests-3] INFO  Log - Enter Password admin123
+2026-11-29 00:06:24 [TestNG-tests-3] INFO  Log - Click login Button
+2026-11-29 00:06:27 [TestNG-tests-2] INFO  Log - Enter in Employee Name text is Test
+2026-11-29 00:06:27 [TestNG-tests-2] INFO  Log - Searching for employee Test
+2026-11-29 00:06:28 [TestNG-tests-2] WARN  RetryAnalyzer - Retrying failed test 'searchForExistingEmployee' (attempt 1 of 2)
+2026-11-29 00:06:29 [TestNG-tests-3] INFO  Log - PASSED: OpenAddEmployee
+2026-11-29 00:06:44 [TestNG-tests-2] INFO  Log - STARTED:tests.PimTests.searchForExistingEmployee
+2026-11-29 00:06:44 [TestNG-tests-2] INFO  Log - Enter UserName Admin
+2026-11-29 00:06:45 [TestNG-tests-2] INFO  Log - Enter Password admin123
+2026-11-29 00:06:45 [TestNG-tests-2] INFO  Log - Click login Button
+2026-11-29 00:06:46 [TestNG-tests-3] INFO  Log - STARTED:tests.AddEmployeeTest.addEmployeeWithFirstNameFieldEmpty
+2026-11-29 00:06:46 [TestNG-tests-3] INFO  Log - Enter UserName Admin
+2026-11-29 00:06:48 [TestNG-tests-1] INFO  Log - STARTED:tests.LoginTests.getValidUser
+2026-11-29 00:06:48 [TestNG-tests-1] INFO  Log - Enter UserName Admin
+2026-11-29 00:06:48 [TestNG-tests-3] INFO  Log - Enter Password admin123
+2026-11-29 00:06:48 [TestNG-tests-3] INFO  Log - Click login Button
+2026-11-29 00:06:48 [TestNG-tests-2] INFO  Log - Enter in Employee Name text is Test
+2026-11-29 00:06:49 [TestNG-tests-2] INFO  Log - Searching for employee Test
+2026-11-29 00:06:49 [TestNG-tests-1] INFO  Log - Enter Password admin123
+2026-11-29 00:06:49 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:06:50 [TestNG-tests-2] WARN  RetryAnalyzer - Retrying failed test 'searchForExistingEmployee' (attempt 2 of 2)
+2026-11-29 00:06:51 [TestNG-tests-1] INFO  Log - PASSED: getValidUser
+2026-11-29 00:06:53 [TestNG-tests-3] INFO  Log - enter First Name of Employee : 
+2026-11-29 00:06:54 [TestNG-tests-3] INFO  Log - enter Last Name of Employee : Ahmed
+2026-11-29 00:06:54 [TestNG-tests-3] INFO  Log - Click Save Button to Add new Employee
+2026-11-29 00:06:55 [TestNG-tests-3] INFO  Log - PASSED: addEmployeeWithFirstNameFieldEmpty
+2026-11-29 00:07:04 [TestNG-tests-2] INFO  Log - STARTED:tests.PimTests.searchForExistingEmployee
+2026-11-29 00:07:04 [TestNG-tests-2] INFO  Log - Enter UserName Admin
+2026-11-29 00:07:05 [TestNG-tests-2] INFO  Log - Enter Password admin123
+2026-11-29 00:07:05 [TestNG-tests-2] INFO  Log - Click login Button
+2026-11-29 00:07:06 [TestNG-tests-1] INFO  Log - STARTED:tests.LoginTests.invalidLogin
+2026-11-29 00:07:06 [TestNG-tests-1] INFO  Log - Enter UserName wronguser
+2026-11-29 00:07:07 [TestNG-tests-1] INFO  Log - Enter Password 123
+2026-11-29 00:07:07 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:07:08 [TestNG-tests-3] INFO  Log - STARTED:tests.AddEmployeeTest.addNewEmployeeSuccessfully
+2026-11-29 00:07:08 [TestNG-tests-3] INFO  Log - Enter UserName Admin
+2026-11-29 00:07:08 [TestNG-tests-2] INFO  Log - Enter in Employee Name text is Test
+2026-11-29 00:07:09 [TestNG-tests-1] INFO  Log - get message from Alert Invalid Login MSG: Invalid credentials
+2026-11-29 00:07:09 [TestNG-tests-1] INFO  Log - PASSED: invalidLogin
+2026-11-29 00:07:09 [TestNG-tests-2] INFO  Log - Searching for employee Test
+2026-11-29 00:07:09 [TestNG-tests-3] INFO  Log - Enter Password admin123
+2026-11-29 00:07:09 [TestNG-tests-3] INFO  Log - Click login Button
+2026-11-29 00:07:10 [TestNG-tests-2] ERROR Log - stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.88)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [aaaec3c55c92f4d0a2471204a31d60ef, getElementText {id=f.33BAD9FA7803D85EE3F9AF52F447946E.d.5AC5E7C874BAE381997C142DD9E39634.e.100}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.88, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\ahlla\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57446}, goog:processID: 5768, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57446/devtoo..., se:cdpVersion: 158.0.8127.88, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (aaaec3c55c92f4d0a2471204a31d60ef)] -> css selector: div.oxd-table-body div.oxd-table-card]
+Session ID: aaaec3c55c92f4d0a2471204a31d60ef
+2026-11-29 00:07:15 [TestNG-tests-3] INFO  Log - enter First Name of Employee : Mariam
+2026-11-29 00:07:15 [TestNG-tests-3] INFO  Log - enter Last Name of Employee : Ali8473
+2026-11-29 00:07:15 [TestNG-tests-3] INFO  Log - Click Save Button to Add new Employee
+2026-11-29 00:07:19 [TestNG-tests-1] INFO  Log - STARTED:tests.AdminTest.adminVerifyAddUserPage
+2026-11-29 00:07:19 [TestNG-tests-1] INFO  Log - Enter UserName Admin
+2026-11-29 00:07:21 [TestNG-tests-1] INFO  Log - Enter Password admin123
+2026-11-29 00:07:21 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:07:22 [TestNG-tests-3] INFO  Log - Enter in Employee Name text is Mariam Ali8473
+2026-11-29 00:07:22 [TestNG-tests-2] INFO  Log - STARTED:tests.PimTests.searchForNonExistingEmployee
+2026-11-29 00:07:22 [TestNG-tests-2] INFO  Log - Enter UserName Admin
+2026-11-29 00:07:22 [TestNG-tests-3] INFO  Log - Searching for employee Mariam Ali8473
+2026-11-29 00:07:23 [TestNG-tests-3] INFO  Log - Records Found displayed: (160) Records Found
+2026-11-29 00:07:23 [TestNG-tests-3] INFO  Log - PASSED: addNewEmployeeSuccessfully
+2026-11-29 00:07:23 [TestNG-tests-2] INFO  Log - Enter Password admin123
+2026-11-29 00:07:23 [TestNG-tests-2] INFO  Log - Click login Button
+2026-11-29 00:07:24 [TestNG-tests-1] INFO  Log - Click UserManagemet > Users to open Users Page
+2026-11-29 00:07:26 [TestNG-tests-1] INFO  Log - Click Add in Users Page
+2026-11-29 00:07:28 [TestNG-tests-2] INFO  Log - Enter in Employee Name text is Aljhghfxx
+2026-11-29 00:07:28 [TestNG-tests-2] INFO  Log - Searching for employee Aljhghfxx
+2026-11-29 00:07:29 [TestNG-tests-1] INFO  Log - PASSED: adminVerifyAddUserPage
+2026-11-29 00:07:29 [TestNG-tests-2] INFO  Log - Records Found displayed: No Records Found
+2026-11-29 00:07:29 [TestNG-tests-2] INFO  Log - PASSED: searchForNonExistingEmployee
+2026-11-29 00:07:54 [TestNG-tests-1] INFO  Log - STARTED:tests.AdminTest.verifyOrangeHRMLinkFooter
+2026-11-29 00:07:54 [TestNG-tests-1] INFO  Log - Enter UserName Admin
+2026-11-29 00:07:55 [TestNG-tests-1] INFO  Log - Enter Password admin123
+2026-11-29 00:07:55 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:08:03 [TestNG-tests-1] INFO  Log - PASSED: verifyOrangeHRMLinkFooter
+2026-11-29 00:08:10 [TestNG-tests-1] INFO  Log - STARTED:tests.AdminTest.verifySidebarMenuItems
+2026-11-29 00:08:10 [TestNG-tests-1] INFO  Log - Enter UserName Admin
+2026-11-29 00:08:11 [TestNG-tests-1] INFO  Log - Enter Password admin123
+2026-11-29 00:08:11 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:08:13 [TestNG-tests-1] INFO  Log - PASSED: verifySidebarMenuItems
+2026-11-29 00:08:13 [main] INFO  Log - Test Suite Finished Now
+2026-11-29 00:08:15 [main] INFO  Log - Allure report generated successfully!
+2026-11-29 00:08:15 [main] INFO  Log - Allure report opened successfully!
+2026-11-29 00:21:41 [main] INFO  Log - Test Suite Starts Now!
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 01e10709-a84b-4082-b464-97dff9b29fb0-result.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 07ee688f-0682-4f04-9b78-4f1402c78739-result.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 0819c363-f3c4-45ac-89c9-4e29c0f8ca7f-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 097e1750-461e-4a8f-ad6d-1761c317bcab-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 0e1ba154-96d0-4429-bd93-218eabd1c9ba-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 102f64a6-693d-47db-8d93-dccba39d5841-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 1083e42f-32cf-4e47-9ffc-4eb47e3c4b6b-result.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 1f705c6f-f936-4124-883d-e72962b957cb-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 1fd74098-1bb5-4032-9622-74e1f4a93898-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 295e53bb-f651-4c06-8de7-fa632da1ef45-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 2ad86181-e937-46b6-87df-33714993a269-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 2b73aea6-3788-44f6-b349-400e777c96ca-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 3019cbcf-b08e-4978-8bd2-4d92323cc2f0-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 32ca8344-49e9-4231-98cc-34977284bb4b-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 34388898-3ed8-4202-9996-a691ea58264c-result.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 3ce1900c-f2a4-41cd-bde1-2663153967aa-result.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 3f4dbeb7-811e-4927-b271-35c53069eed9-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 486a6f4c-d0aa-458c-ab07-9c5b18b4df5b-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 48851817-bca2-44f0-b355-c19ae9c0aec3-result.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 54ed9e7c-7354-447a-b727-83b9d5f23133-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 5be7cf39-a8b6-4976-96d8-e78602ae1e3e-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 5c128885-6c6a-4e06-84e2-097690aad6cb-result.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 61857ec1-388a-499b-8bad-8abd35efb908-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 6544dbfd-73e5-40c9-a1c1-ea03447d0be0-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 699b153b-2597-4279-94a7-147a6b2f8ae5-result.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 6cd4846c-82ec-4dab-bce1-a4a63e836d5f-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 6d1936e2-0cc4-4c7f-a871-a430453d6144-result.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 6d1d9765-703a-43a7-8ab6-05fd3e70cc7b-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 6dc6d34d-05c8-45e9-828d-f0cc5bdb346f-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 6e03c7b3-c9c6-42b6-98b0-0ec015ace554-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 71b6ec1f-1c63-4fa7-9352-b3b5d0047fe3-result.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 7280cfb7-9317-4397-ad29-dedf1f3cee7b-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 7470c72b-1edf-4cab-873f-de9333cde3b2-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 757aad1b-876e-4a0a-b113-8d99123518c7-result.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 821c7500-4ea7-4d3b-9848-30577d6c3821-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 8d8eeaee-8cc7-48bb-b86d-3a91811b73d1-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 8f583ba5-b6be-4174-939f-eb2b276630bc-result.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 91a55514-d888-4a9a-99f9-abf5f89f8f97-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 9a1d6ac7-2b9f-42d6-86cc-778df1655b79-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: 9b3dae02-0f0a-46ff-9b16-638240c4a47c-result.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: a47e4f77-606e-40ac-99c6-f5cf4b40259e-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: a81834a7-1f9d-474c-a127-cab4544daaaf-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: abf0721b-e104-47c4-92ce-b757a19ef590-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: afebd836-5d3d-4afb-9628-15a704334052-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: b4a7d279-2167-4160-bfc5-692b776042d2-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: b5a16657-4ff6-4720-a85e-79db30ba7861-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: ba25fc57-f51c-4a4c-a4dd-2e07d963ab89-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: c1ab433d-5085-49b0-8ff9-d292f21c45a5-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: ccce6579-8b91-4d08-a20c-8008d0c6af26-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: e00e459b-0b97-4e8a-810e-da7a59ce212e-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: ef1bf33f-c1c1-4149-9553-2d4007e28e5d-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: f0453640-d245-4e78-b1d6-058124c2605d-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: f68bfa00-5511-4e4b-9ec0-5b3b5ab4c49c-container.json
+2026-11-29 00:21:41 [main] INFO  Log - Deleted: fff5cbef-acec-4ba8-b047-c96da3009a52-container.json
+2026-11-29 00:21:49 [TestNG-tests-1] INFO  Log - STARTED:tests.LoginTests.empltyFieldsLogin
+2026-11-29 00:21:49 [TestNG-tests-1] INFO  Log - Enter UserName 
+2026-11-29 00:21:50 [TestNG-tests-1] INFO  Log - Enter Password 
+2026-11-29 00:21:50 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:21:50 [TestNG-tests-1] INFO  Log - PASSED: empltyFieldsLogin
+2026-11-29 00:21:55 [TestNG-tests-1] INFO  Log - STARTED:tests.LoginTests.getValidUser
+2026-11-29 00:21:55 [TestNG-tests-1] INFO  Log - Enter UserName Admin
+2026-11-29 00:21:56 [TestNG-tests-1] INFO  Log - Enter Password admin123
+2026-11-29 00:21:56 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:21:59 [TestNG-tests-1] INFO  Log - PASSED: getValidUser
+2026-11-29 00:22:39 [TestNG-tests-1] INFO  Log - STARTED:tests.LoginTests.invalidLogin
+2026-11-29 00:22:39 [TestNG-tests-1] INFO  Log - Enter UserName wronguser
+2026-11-29 00:22:40 [TestNG-tests-1] INFO  Log - Enter Password 123
+2026-11-29 00:22:40 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:22:43 [TestNG-tests-1] INFO  Log - get message from Alert Invalid Login MSG: Invalid credentials
+2026-11-29 00:22:43 [TestNG-tests-1] INFO  Log - PASSED: invalidLogin
+2026-11-29 00:23:17 [TestNG-tests-1] INFO  Log - STARTED:tests.PimTests.searchForExistingEmployee
+2026-11-29 00:23:17 [TestNG-tests-1] INFO  Log - Enter UserName Admin
+2026-11-29 00:23:18 [TestNG-tests-1] INFO  Log - Enter Password admin123
+2026-11-29 00:23:18 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:23:21 [TestNG-tests-1] INFO  Log - Enter in Employee Name text is Test
+2026-11-29 00:23:22 [TestNG-tests-1] INFO  Log - Searching for employee Test
+2026-11-29 00:23:23 [TestNG-tests-1] INFO  Log - Search result rows: [0401
+Auto1795897635726
+Test, 0404
+Auto356f0da9
+SearchTest, 054739703
+DennisHtcgr Test
+CyHxnqpqzm, 032200395
+DennisWowzp Test
+CyOzwydlgb, 090035727
+GraceSacfn Test
+CyQcftffhx, 0468
+Graduation
+Tester5029, 0480
+Mariam
+Tester, 0001
+Orange
+Test, 0382
+QAmx0uqxeje97 Tester
+Automation, 0392
+QAmx0uyooqjx1 Tester
+Automation, 0450
+QAmx0vjjeu0hd Tester
+Automation, 0462
+QAmx0vq3fmugu Tester
+Automation, 0465
+QAmx0vtmw05nb Tester
+Automation, 0478
+QAmx0wb92uc9q Tester
+Automation, 0483
+QAmx0wffj3y0t Tester
+Automation, 0492
+QAmx0wjh4sq07 Tester
+Automation, 0551
+QAmx0wzx3xv9x Tester
+Automation, 0313
+sww
+test, 0310
+sww
+test, T3a2c9aaa
+Test Automation
+User3a2c9aaa
+Software Engineer
+Full-Time Permanent
+Engineering, Tb89d7d53
+Test
+Userb89d7d53, Tec30595a
+Test Automation
+Userec30595a, T505e503a
+Test Automation
+User505e503a, Ta19309df
+Test Automation
+Usera19309df, Tbc5c63ca
+Test Automation
+Userbc5c63ca, T9f038da8
+Test Automation
+User9f038da8, Ta2475b52
+Test Automation
+Usera2475b52
+Software Engineer
+Full-Time Permanent
+Engineering, Tbf81fb5f
+Test
+Userbf81fb5f, T954b9a2c
+Test Automation
+User954b9a2c
+Software Engineer
+Full-Time Permanent
+Engineering, T43762676
+Test Automation
+User43762676, T81d0c179
+Test Automation
+User81d0c179, T228d8e3c
+Test Automation
+User228d8e3c
+Software Engineer
+Full-Time Permanent
+Engineering, T9427210a
+Test Automation
+User9427210a]
+2026-11-29 00:23:23 [TestNG-tests-1] INFO  Log - PASSED: searchForExistingEmployee
+2026-11-29 00:23:28 [TestNG-tests-1] INFO  Log - STARTED:tests.PimTests.searchForNonExistingEmployee
+2026-11-29 00:23:28 [TestNG-tests-1] INFO  Log - Enter UserName Admin
+2026-11-29 00:23:28 [TestNG-tests-1] INFO  Log - Enter Password admin123
+2026-11-29 00:23:28 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:23:32 [TestNG-tests-1] INFO  Log - Enter in Employee Name text is Aljhghfxx
+2026-11-29 00:23:32 [TestNG-tests-1] INFO  Log - Searching for employee Aljhghfxx
+2026-11-29 00:23:33 [TestNG-tests-1] INFO  Log - Records Found displayed: No Records Found
+2026-11-29 00:23:33 [TestNG-tests-1] INFO  Log - PASSED: searchForNonExistingEmployee
+2026-11-29 00:23:38 [TestNG-tests-1] INFO  Log - STARTED:tests.AddEmployeeTest.OpenAddEmployee
+2026-11-29 00:23:38 [TestNG-tests-1] INFO  Log - Enter UserName Admin
+2026-11-29 00:23:39 [TestNG-tests-1] INFO  Log - Enter Password admin123
+2026-11-29 00:23:39 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:23:43 [TestNG-tests-1] INFO  Log - PASSED: OpenAddEmployee
+2026-11-29 00:23:49 [TestNG-tests-1] INFO  Log - STARTED:tests.AddEmployeeTest.addEmployeeWithFirstNameFieldEmpty
+2026-11-29 00:23:49 [TestNG-tests-1] INFO  Log - Enter UserName Admin
+2026-11-29 00:23:49 [TestNG-tests-1] INFO  Log - Enter Password admin123
+2026-11-29 00:23:49 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:23:54 [TestNG-tests-1] INFO  Log - enter First Name of Employee : 
+2026-11-29 00:23:54 [TestNG-tests-1] INFO  Log - enter Last Name of Employee : Ahmed
+2026-11-29 00:23:54 [TestNG-tests-1] INFO  Log - Click Save Button to Add new Employee
+2026-11-29 00:23:56 [TestNG-tests-1] INFO  Log - PASSED: addEmployeeWithFirstNameFieldEmpty
+2026-11-29 00:24:02 [TestNG-tests-1] INFO  Log - STARTED:tests.AddEmployeeTest.addNewEmployeeSuccessfully
+2026-11-29 00:24:02 [TestNG-tests-1] INFO  Log - Enter UserName Admin
+2026-11-29 00:24:03 [TestNG-tests-1] INFO  Log - Enter Password admin123
+2026-11-29 00:24:03 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:24:08 [TestNG-tests-1] INFO  Log - enter First Name of Employee : Mariam
+2026-11-29 00:24:08 [TestNG-tests-1] INFO  Log - enter Last Name of Employee : Ali2637
+2026-11-29 00:24:08 [TestNG-tests-1] INFO  Log - Click Save Button to Add new Employee
+2026-11-29 00:24:14 [TestNG-tests-1] INFO  Log - Enter in Employee Name text is Mariam Ali2637
+2026-11-29 00:24:15 [TestNG-tests-1] INFO  Log - Searching for employee Mariam Ali2637
+2026-11-29 00:24:16 [TestNG-tests-1] INFO  Log - Records Found displayed: (178) Records Found
+2026-11-29 00:24:16 [TestNG-tests-1] INFO  Log - PASSED: addNewEmployeeSuccessfully
+2026-11-29 00:24:31 [TestNG-tests-1] INFO  Log - STARTED:tests.AdminTest.adminVerifyAddUserPage
+2026-11-29 00:24:31 [TestNG-tests-1] INFO  Log - Enter UserName Admin
+2026-11-29 00:24:33 [TestNG-tests-1] INFO  Log - Enter Password admin123
+2026-11-29 00:24:33 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:24:37 [TestNG-tests-1] INFO  Log - Click UserManagemet > Users to open Users Page
+2026-11-29 00:24:38 [TestNG-tests-1] INFO  Log - Click Add in Users Page
+2026-11-29 00:24:40 [TestNG-tests-1] INFO  Log - PASSED: adminVerifyAddUserPage
+2026-11-29 00:24:57 [TestNG-tests-1] INFO  Log - STARTED:tests.AdminTest.verifyOrangeHRMLinkFooter
+2026-11-29 00:24:57 [TestNG-tests-1] INFO  Log - Enter UserName Admin
+2026-11-29 00:24:58 [TestNG-tests-1] INFO  Log - Enter Password admin123
+2026-11-29 00:24:58 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:25:06 [TestNG-tests-1] INFO  Log - PASSED: verifyOrangeHRMLinkFooter
+2026-11-29 00:25:15 [TestNG-tests-1] INFO  Log - STARTED:tests.AdminTest.verifySidebarMenuItems
+2026-11-29 00:25:15 [TestNG-tests-1] INFO  Log - Enter UserName Admin
+2026-11-29 00:25:16 [TestNG-tests-1] INFO  Log - Enter Password admin123
+2026-11-29 00:25:16 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:25:18 [TestNG-tests-1] INFO  Log - PASSED: verifySidebarMenuItems
+2026-11-29 00:25:18 [main] INFO  Log - Test Suite Finished Now
+2026-11-29 00:25:20 [main] INFO  Log - Allure report generated successfully!
+2026-11-29 00:25:20 [main] INFO  Log - Allure report opened successfully!
+2026-11-29 00:27:38 [main] INFO  Log - Test Suite Starts Now!
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 0349d523-bbb1-4735-934b-b97d2dbfe5ff-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 05162371-cfee-424d-ae68-3002443a5cef-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 092c9200-43f2-4f1b-b4b5-666e9f3cb85b-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 0f604ec6-63a2-40fc-8e7a-3fa340b97ca8-result.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 1115216c-fe37-4703-91e9-9dd420cd7e4b-result.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 14be6372-0c02-402e-99c0-ea78983d1c03-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 1898cd37-387e-43f3-ae34-a95d78827fbf-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 1ca8d34e-d919-4bc8-b859-5124a14ed120-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 257712f3-44d5-44f2-94ce-d1ec751687a6-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 2612a5c4-5196-4569-8bc5-089290877be3-result.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 2cb68562-b947-4140-8390-6df4ce08fd52-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 37fd9978-460f-475a-9d30-25cf284143e2-result.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 389969f6-7f18-46c1-9f25-27964a5455c2-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 3d34aa34-6e9d-4748-8e95-832c16874f88-result.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 3d357c4a-2fa9-488e-a912-897233b5cda1-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 40b4a231-e020-4b9b-ae39-c8c1abef5926-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 4843bbda-ce53-415e-829e-6db377791d9b-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 4a59aedb-2f83-4cfe-93b6-b623754fcc6e-result.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 5166b325-4acc-4b85-9f95-1012bdb87b44-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 57e22431-6f56-4b8e-b63c-671809612005-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 58bc4556-2d43-4525-8897-ad8cd780edd1-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 598ee70b-5b40-4ef6-9af4-3f6eb422a7e0-result.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 5b749fae-0fc7-4de3-a551-75a15b4e09a0-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 5ccde862-8fbe-4920-b841-0373f3865541-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 6086a695-96d4-42a5-bae1-6f58decee8bb-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 65e93581-4d01-4df1-9f0c-3049ee6dfa40-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 6907f671-fd87-4928-8b5b-5447ad256ccc-result.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 77ea1e43-d11e-4c58-8902-652026e421f7-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 7f2e91c3-cfdb-4d5c-b909-4c51860e70c8-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 881e4f3d-53f5-4ca3-a858-e4e82b22dce3-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 8db3831e-f530-4e74-89ac-0eaa57a4e6b7-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 8df300c1-426f-4c9d-8a4b-cab3b615bace-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: 8fa04d1e-38b9-49b4-a16f-d7bbc050e372-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: a1630dae-2b4c-4dda-85f5-d1a4dec7abf3-result.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: a239aa4c-3074-4d6c-a79a-ffc254c297fb-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: a23c3d10-f8fc-4618-921e-95ef469cee72-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: a45eaf56-57f0-44b2-80fc-bc3aff6e0f03-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: ac7dcd39-423e-47f7-addd-20c968f47c17-result.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: ba0efe5a-5f28-4687-b33b-a57df07f86dd-result.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: baff29d3-cba1-4420-aff7-a4fd80750930-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: be9fe500-85c5-4e83-9cc1-8ceb3430ee15-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: bf5aa623-0f33-4282-8323-99e27d94293d-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: d4b78fed-b2b0-4024-b947-a93b88d2b60a-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: d764e80b-9765-4ce7-86ea-11e8d35ca208-container.json
+2026-11-29 00:27:38 [main] INFO  Log - Deleted: fa31c7ce-5476-4679-a865-155c69bad182-container.json
+2026-11-29 00:28:26 [TestNG-tests-3] INFO  Log - STARTED:tests.AddEmployeeTest.OpenAddEmployee
+2026-11-29 00:28:26 [TestNG-tests-3] INFO  Log - Enter UserName Admin
+2026-11-29 00:28:32 [TestNG-tests-1] INFO  Log - STARTED:tests.LoginTests.empltyFieldsLogin
+2026-11-29 00:28:32 [TestNG-tests-1] INFO  Log - Enter UserName 
+2026-11-29 00:28:36 [TestNG-tests-3] INFO  Log - Enter Password admin123
+2026-11-29 00:28:36 [TestNG-tests-3] INFO  Log - Click login Button
+2026-11-29 00:28:41 [TestNG-tests-1] INFO  Log - Enter Password 
+2026-11-29 00:28:41 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:28:42 [TestNG-tests-1] INFO  Log - PASSED: empltyFieldsLogin
+2026-11-29 00:28:45 [TestNG-tests-3] INFO  Log - PASSED: OpenAddEmployee
+2026-11-29 00:29:00 [TestNG-tests-2] INFO  Log - STARTED:tests.PimTests.searchForExistingEmployee
+2026-11-29 00:29:00 [TestNG-tests-2] INFO  Log - Enter UserName Admin
+2026-11-29 00:29:03 [TestNG-tests-2] INFO  Log - Enter Password admin123
+2026-11-29 00:29:03 [TestNG-tests-2] INFO  Log - Click login Button
+2026-11-29 00:29:08 [TestNG-tests-2] INFO  Log - Enter in Employee Name text is Test
+2026-11-29 00:29:08 [TestNG-tests-1] INFO  Log - STARTED:tests.LoginTests.getValidUser
+2026-11-29 00:29:08 [TestNG-tests-1] INFO  Log - Enter UserName Admin
+2026-11-29 00:29:08 [TestNG-tests-2] INFO  Log - Searching for employee Test
+2026-11-29 00:29:08 [TestNG-tests-3] INFO  Log - STARTED:tests.AddEmployeeTest.addEmployeeWithFirstNameFieldEmpty
+2026-11-29 00:29:08 [TestNG-tests-3] INFO  Log - Enter UserName Admin
+2026-11-29 00:29:09 [TestNG-tests-1] INFO  Log - Enter Password admin123
+2026-11-29 00:29:09 [TestNG-tests-2] WARN  RetryAnalyzer - Retrying failed test 'searchForExistingEmployee' (attempt 1 of 2)
+2026-11-29 00:29:09 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:29:10 [TestNG-tests-3] INFO  Log - Enter Password admin123
+2026-11-29 00:29:10 [TestNG-tests-3] INFO  Log - Click login Button
+2026-11-29 00:29:10 [TestNG-tests-1] INFO  Log - PASSED: getValidUser
+2026-11-29 00:29:14 [TestNG-tests-3] INFO  Log - enter First Name of Employee : 
+2026-11-29 00:29:14 [TestNG-tests-3] INFO  Log - enter Last Name of Employee : Ahmed
+2026-11-29 00:29:14 [TestNG-tests-3] INFO  Log - Click Save Button to Add new Employee
+2026-11-29 00:29:16 [TestNG-tests-3] INFO  Log - PASSED: addEmployeeWithFirstNameFieldEmpty
+2026-11-29 00:29:22 [TestNG-tests-2] INFO  Log - STARTED:tests.PimTests.searchForExistingEmployee
+2026-11-29 00:29:22 [TestNG-tests-2] INFO  Log - Enter UserName Admin
+2026-11-29 00:29:24 [TestNG-tests-2] INFO  Log - Enter Password admin123
+2026-11-29 00:29:24 [TestNG-tests-2] INFO  Log - Click login Button
+2026-11-29 00:29:25 [TestNG-tests-1] INFO  Log - STARTED:tests.LoginTests.invalidLogin
+2026-11-29 00:29:25 [TestNG-tests-1] INFO  Log - Enter UserName wronguser
+2026-11-29 00:29:26 [TestNG-tests-1] INFO  Log - Enter Password 123
+2026-11-29 00:29:26 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:29:27 [TestNG-tests-2] INFO  Log - Enter in Employee Name text is Test
+2026-11-29 00:29:28 [TestNG-tests-2] INFO  Log - Searching for employee Test
+2026-11-29 00:29:28 [TestNG-tests-1] INFO  Log - get message from Alert Invalid Login MSG: Invalid credentials
+2026-11-29 00:29:28 [TestNG-tests-1] INFO  Log - PASSED: invalidLogin
+2026-11-29 00:29:28 [TestNG-tests-2] WARN  RetryAnalyzer - Retrying failed test 'searchForExistingEmployee' (attempt 2 of 2)
+2026-11-29 00:29:31 [TestNG-tests-3] INFO  Log - STARTED:tests.AddEmployeeTest.addNewEmployeeSuccessfully
+2026-11-29 00:29:31 [TestNG-tests-3] INFO  Log - Enter UserName Admin
+2026-11-29 00:29:33 [TestNG-tests-3] INFO  Log - Enter Password admin123
+2026-11-29 00:29:33 [TestNG-tests-3] INFO  Log - Click login Button
+2026-11-29 00:29:38 [TestNG-tests-3] INFO  Log - enter First Name of Employee : Mariam
+2026-11-29 00:29:38 [TestNG-tests-3] INFO  Log - enter Last Name of Employee : Ali1689
+2026-11-29 00:29:38 [TestNG-tests-3] INFO  Log - Click Save Button to Add new Employee
+2026-11-29 00:29:45 [TestNG-tests-3] INFO  Log - Enter in Employee Name text is Mariam Ali1689
+2026-11-29 00:29:46 [TestNG-tests-3] INFO  Log - Searching for employee Mariam Ali1689
+2026-11-29 00:29:46 [TestNG-tests-3] INFO  Log - Records Found displayed: (184) Records Found
+2026-11-29 00:29:46 [TestNG-tests-3] INFO  Log - PASSED: addNewEmployeeSuccessfully
+2026-11-29 00:29:48 [TestNG-tests-1] INFO  Log - STARTED:tests.AdminTest.adminVerifyAddUserPage
+2026-11-29 00:29:48 [TestNG-tests-1] INFO  Log - Enter UserName Admin
+2026-11-29 00:29:48 [TestNG-tests-2] INFO  Log - STARTED:tests.PimTests.searchForExistingEmployee
+2026-11-29 00:29:48 [TestNG-tests-2] INFO  Log - Enter UserName Admin
+2026-11-29 00:29:49 [TestNG-tests-1] INFO  Log - Enter Password admin123
+2026-11-29 00:29:49 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:29:49 [TestNG-tests-2] INFO  Log - Enter Password admin123
+2026-11-29 00:29:49 [TestNG-tests-2] INFO  Log - Click login Button
+2026-11-29 00:29:52 [TestNG-tests-1] INFO  Log - Click UserManagemet > Users to open Users Page
+2026-11-29 00:29:52 [TestNG-tests-2] INFO  Log - Enter in Employee Name text is Test
+2026-11-29 00:29:53 [TestNG-tests-2] INFO  Log - Searching for employee Test
+2026-11-29 00:29:54 [TestNG-tests-1] INFO  Log - Click Add in Users Page
+2026-11-29 00:29:54 [TestNG-tests-2] INFO  Log - Search result rows: [0401
+Auto1795897635726
+Test, 0404
+Auto356f0da9
+SearchTest, 054739703
+DennisHtcgr Test
+CyHxnqpqzm, 032200395
+DennisWowzp Test
+CyOzwydlgb, 090035727
+GraceSacfn Test
+CyQcftffhx, 0468
+Graduation
+Tester5029, 0480
+Mariam
+Tester, 0001
+Orange
+Test, 0382
+QAmx0uqxeje97 Tester
+Automation, 0392
+QAmx0uyooqjx1 Tester
+Automation, 0450
+QAmx0vjjeu0hd Tester
+Automation, 0462
+QAmx0vq3fmugu Tester
+Automation, 0465
+QAmx0vtmw05nb Tester
+Automation, 0478
+QAmx0wb92uc9q Tester
+Automation, 0483
+QAmx0wffj3y0t Tester
+Automation, 0492
+QAmx0wjh4sq07 Tester
+Automation, 0551
+QAmx0wzx3xv9x Tester
+Automation, 0567
+QAmx0x3vpbh5v Tester
+Automation, 0573
+QAmx0x7o3n11s Tester
+Automation, 0313
+sww
+test, 0310
+sww
+test, T505e503a
+Test Automation
+User505e503a, T954b9a2c
+Test Automation
+User954b9a2c
+Software Engineer
+Full-Time Permanent
+Engineering, Tbc5c63ca
+Test Automation
+Userbc5c63ca, Ta19309df
+Test Automation
+Usera19309df, Ta2475b52
+Test Automation
+Usera2475b52
+Software Engineer
+Full-Time Permanent
+Engineering, T9f038da8
+Test Automation
+User9f038da8, T43762676
+Test Automation
+User43762676, Tbf81fb5f
+Test
+Userbf81fb5f, T81d0c179
+Test Automation
+User81d0c179, T228d8e3c
+Test Automation
+User228d8e3c
+Software Engineer
+Full-Time Permanent
+Engineering, T9427210a
+Test Automation
+User9427210a, T3a2c9aaa
+Test Automation
+User3a2c9aaa
+Software Engineer
+Full-Time Permanent
+Engineering, Tec30595a
+Test Automation
+Userec30595a, Tb89d7d53
+Test
+Userb89d7d53]
+2026-11-29 00:29:54 [TestNG-tests-2] INFO  Log - PASSED: searchForExistingEmployee
+2026-11-29 00:29:55 [TestNG-tests-1] INFO  Log - PASSED: adminVerifyAddUserPage
+2026-11-29 00:30:02 [TestNG-tests-2] INFO  Log - STARTED:tests.PimTests.searchForNonExistingEmployee
+2026-11-29 00:30:02 [TestNG-tests-2] INFO  Log - Enter UserName Admin
+2026-11-29 00:30:03 [TestNG-tests-2] INFO  Log - Enter Password admin123
+2026-11-29 00:30:04 [TestNG-tests-2] INFO  Log - Click login Button
+2026-11-29 00:30:05 [TestNG-tests-1] INFO  Log - STARTED:tests.AdminTest.verifyOrangeHRMLinkFooter
+2026-11-29 00:30:05 [TestNG-tests-1] INFO  Log - Enter UserName Admin
+2026-11-29 00:30:06 [TestNG-tests-1] INFO  Log - Enter Password admin123
+2026-11-29 00:30:06 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:30:07 [TestNG-tests-2] INFO  Log - Enter in Employee Name text is Aljhghfxx
+2026-11-29 00:30:07 [TestNG-tests-2] INFO  Log - Searching for employee Aljhghfxx
+2026-11-29 00:30:08 [TestNG-tests-2] INFO  Log - Records Found displayed: No Records Found
+2026-11-29 00:30:08 [TestNG-tests-2] INFO  Log - PASSED: searchForNonExistingEmployee
+2026-11-29 00:30:17 [TestNG-tests-1] INFO  Log - PASSED: verifyOrangeHRMLinkFooter
+2026-11-29 00:30:35 [TestNG-tests-1] INFO  Log - STARTED:tests.AdminTest.verifySidebarMenuItems
+2026-11-29 00:30:35 [TestNG-tests-1] INFO  Log - Enter UserName Admin
+2026-11-29 00:30:36 [TestNG-tests-1] INFO  Log - Enter Password admin123
+2026-11-29 00:30:36 [TestNG-tests-1] INFO  Log - Click login Button
+2026-11-29 00:30:38 [TestNG-tests-1] INFO  Log - PASSED: verifySidebarMenuItems
+2026-11-29 00:30:38 [main] INFO  Log - Test Suite Finished Now
+2026-11-29 00:30:41 [main] INFO  Log - Allure report generated successfully!
+2026-11-29 00:30:41 [main] INFO  Log - Allure report opened successfully!

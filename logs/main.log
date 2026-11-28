@@ -1,0 +1,420 @@
+Test Suite Starts Now!
+Deleted: 02180aa2-9e9f-4978-b878-6a7db558c10b-container.json
+Deleted: 021ab4ee-2f47-4eba-8370-7062ea12d3d8-container.json
+Deleted: 05549ae3-55a7-4dea-9b5f-817c5eead76b-container.json
+Deleted: 07d2a513-f1a3-4e07-a473-e15b2842ecc5-result.json
+Deleted: 07eda017-7723-4ebd-af26-db576715e5b4-result.json
+Deleted: 085e19ac-4011-4e68-a51b-2768fce88a98-container.json
+Deleted: 086cefe1-e925-4b60-85b9-9b4b72e6729e-container.json
+Deleted: 0fd29b1e-4e65-4df8-a0c3-7d144b75f975-container.json
+Deleted: 11f29b3b-bfb5-4257-9a38-aa789040922a-result.json
+Deleted: 15daffa4-046f-4e3b-ad5f-5a07c15b21e9-result.json
+Deleted: 181db97d-2f58-4bc5-ad59-8268564656ac-container.json
+Deleted: 1f24205e-c62c-4f05-8ee8-7ef0cc73baf8-container.json
+Deleted: 20e64ecf-7aab-4699-8801-7e66b279838c-container.json
+Deleted: 2129c26c-6bff-4497-adc8-c7bdea32daf1-result.json
+Deleted: 21c475f4-75b3-40dc-a177-fad4b15d22a5-container.json
+Deleted: 23d0dc60-9642-436d-9312-5a584edb3912-container.json
+Deleted: 2dccf741-b984-4298-8aa4-16eb641795d0-result.json
+Deleted: 328ffd99-c82e-4428-a661-add6daa8247d-result.json
+Deleted: 359c7ae3-cf9d-4558-a5a9-7f13d47e7333-container.json
+Deleted: 369713fd-dfd3-40db-b6d5-c31d36a603e4-container.json
+Deleted: 36db2efe-f2d5-4b14-8eae-1186aab3bbb3-container.json
+Deleted: 3de81b3b-8765-42f6-bb49-e8f9748e8618-container.json
+Deleted: 416bc6a3-9020-4f70-a366-abe917a3b388-result.json
+Deleted: 470fd622-42ec-46c0-9d39-3cab549c6b0d-container.json
+Deleted: 49e8ade0-c2b3-4d0f-b5a3-a98b1066d07b-container.json
+Deleted: 4a7dda55-8a8d-4575-bfd4-e95843f08480-container.json
+Deleted: 4c0ba599-d2a5-48d3-8e12-9a42f8b4411f-container.json
+Deleted: 51e4afcb-4dd7-46f1-80e6-0165c0662a3f-result.json
+Deleted: 59927ccc-7bef-45f7-b317-6c883ec004e4-result.json
+Deleted: 66452f0e-eec7-4d81-991a-aafa5e5e5297-container.json
+Deleted: 668500e9-5f89-4291-912d-25bbbcf3a133-container.json
+Deleted: 6b2c95d0-6a56-4b11-9033-a531a40a3c4b-container.json
+Deleted: 74905aac-b80a-4576-9870-8f56798a78a8-container.json
+Deleted: 7b3fdc13-23f0-452c-98de-8bb23f577a6c-container.json
+Deleted: 86a9c0be-3870-4e15-8f23-b82e72b06c24-container.json
+Deleted: 89372462-9730-4208-a014-06c9ddc5f2d7-result.json
+Deleted: 8c20e898-371d-473f-b8c6-7c094edc09fa-result.json
+Deleted: 8ed440ca-0605-4861-a5ba-4e0a28f8fac0-container.json
+Deleted: 938ff39b-2d19-4a1f-8cbd-dac8fe16e5c2-container.json
+Deleted: 940d1068-42ab-4dec-a703-b9dbe08daee3-result.json
+Deleted: 9c8b7fdf-1bf6-4a8f-86f4-76b685b00091-container.json
+Deleted: 9dfccdbc-ffbc-4074-9f84-2f47f9767f30-container.json
+Deleted: a4c68823-4292-426d-b89a-e8d3fb64fc8d-container.json
+Deleted: ac16bf9f-f2fa-481e-b4fa-81ec16933174-container.json
+Deleted: ac2f4021-2d2f-4367-b07a-4c1a884c101e-container.json
+Deleted: b22a27bb-3531-4ece-b219-fa15bf60a6c6-container.json
+Deleted: bc9f256f-990d-4020-b970-a8a6d4affded-container.json
+Deleted: bde366af-1526-4470-a3de-32c7059d1409-container.json
+Deleted: bec3e333-9d19-43cb-8dd6-367671f993b8-container.json
+Deleted: bed03241-3efe-442d-a319-cd73f00eab5e-container.json
+Deleted: c3b975a2-10e3-410e-8306-7203ab1d7e3b-container.json
+Deleted: cfd265ae-70c0-405d-9039-c05a789292e9-container.json
+Deleted: cfdde4e7-9c50-4538-84f8-5a14153c766a-container.json
+Deleted: d2594b61-4655-4ab7-bb4e-15dbf14ca040-result.json
+Deleted: d4bf919b-8aa4-4a92-a5d1-ace735617325-container.json
+Deleted: d637ad9e-e531-4f75-94c3-3131c6b321af-container.json
+Deleted: de381c68-4d47-45c4-b3e1-a602b8f9cf2b-result.json
+Deleted: df03ad6d-2ab8-4398-9361-05fe915fb0a8-container.json
+Deleted: e3efe80c-9637-447c-b2e6-3d9bc7a06535-container.json
+Deleted: e6427a03-ab12-4c99-9d3f-a9e418d84319-container.json
+Deleted: f12c5cdd-0924-4570-ad99-30369cbdf74b-container.json
+Deleted: fcbbd7c5-0756-4c55-813e-827733f37148-result.json
+Deleted: fe408be4-5057-4cc9-a076-204a8accbe66-container.json
+STARTED:tests.AddEmployeeTest.OpenAddEmployee
+Enter UserName Admin
+STARTED:tests.LoginTests.empltyFieldsLogin
+Enter UserName 
+STARTED:tests.PimTests.searchForExistingEmployee
+Enter UserName Admin
+Enter Password 
+Click login Button
+PASSED: empltyFieldsLogin
+Enter Password admin123
+Click login Button
+Enter Password admin123
+Click login Button
+Enter in Employee Name text is Test
+PASSED: OpenAddEmployee
+Searching for employee Test
+Retrying failed test 'searchForExistingEmployee' (attempt 1 of 2)
+STARTED:tests.LoginTests.getValidUser
+Enter UserName Admin
+Enter Password admin123
+Click login Button
+STARTED:tests.AddEmployeeTest.addEmployeeWithFirstNameFieldEmpty
+Enter UserName Admin
+PASSED: getValidUser
+Enter Password admin123
+Click login Button
+STARTED:tests.PimTests.searchForExistingEmployee
+Enter UserName Admin
+Enter Password admin123
+Click login Button
+Enter in Employee Name text is Test
+enter First Name of Employee : 
+enter Last Name of Employee : Ahmed
+Click Save Button to Add new Employee
+Searching for employee Test
+Search result rows: [0401
+Auto1795897635726
+Test, 0404
+Auto356f0da9
+SearchTest, 0001
+Orange
+Test, 0382
+QAmx0uqxeje97 Tester
+Automation, 0392
+QAmx0uyooqjx1 Tester
+Automation, 0450
+QAmx0vjjeu0hd Tester
+Automation, 0462
+QAmx0vq3fmugu Tester
+Automation, 0313
+sww
+test, 0310
+sww
+test, T505e503a
+Test Automation
+User505e503a, T954b9a2c
+Test Automation
+User954b9a2c
+Software Engineer
+Full-Time Permanent
+Engineering, Tbc5c63ca
+Test Automation
+Userbc5c63ca, Ta19309df
+Test Automation
+Usera19309df, Ta2475b52
+Test Automation
+Usera2475b52
+Software Engineer
+Full-Time Permanent
+Engineering, T9f038da8
+Test Automation
+User9f038da8, T43762676
+Test Automation
+User43762676, Tbf81fb5f
+Test
+Userbf81fb5f, T81d0c179
+Test Automation
+User81d0c179, T228d8e3c
+Test Automation
+User228d8e3c
+Software Engineer
+Full-Time Permanent
+Engineering, T9427210a
+Test Automation
+User9427210a, T3a2c9aaa
+Test Automation
+User3a2c9aaa
+Software Engineer
+Full-Time Permanent
+Engineering, Tec30595a
+Test Automation
+Userec30595a, Tb89d7d53
+Test
+Userb89d7d53]
+PASSED: searchForExistingEmployee
+STARTED:tests.LoginTests.invalidLogin
+Enter UserName wronguser
+PASSED: addEmployeeWithFirstNameFieldEmpty
+Enter Password 123
+Click login Button
+get message from Alert Invalid Login MSG: Invalid credentials
+PASSED: invalidLogin
+STARTED:tests.PimTests.searchForNonExistingEmployee
+Enter UserName Admin
+STARTED:tests.AddEmployeeTest.addNewEmployeeSuccessfully
+Enter UserName Admin
+Enter Password admin123
+Enter Password admin123
+Click login Button
+Click login Button
+STARTED:tests.AdminTest.adminVerifyAddUserPage
+Enter UserName Admin
+Enter Password admin123
+Click login Button
+Enter in Employee Name text is Aljhghfxx
+Searching for employee Aljhghfxx
+Records Found displayed: (141) Records Found
+Retrying failed test 'searchForNonExistingEmployee' (attempt 1 of 2)
+enter First Name of Employee : Mariam
+Click UserManagemet > Users to open Users Page
+enter Last Name of Employee : Ali1467
+Click Save Button to Add new Employee
+Click Add in Users Page
+PASSED: adminVerifyAddUserPage
+Enter in Employee Name text is Mariam Ali1467
+Searching for employee Mariam Ali1467
+Records Found displayed: (142) Records Found
+PASSED: addNewEmployeeSuccessfully
+STARTED:tests.PimTests.searchForNonExistingEmployee
+Enter UserName Admin
+Enter Password admin123
+Click login Button
+STARTED:tests.AdminTest.verifyOrangeHRMLinkFooter
+Enter UserName Admin
+Enter Password admin123
+Click login Button
+Enter in Employee Name text is Aljhghfxx
+Searching for employee Aljhghfxx
+Records Found displayed: No Records Found
+PASSED: searchForNonExistingEmployee
+Retrying failed test 'verifyOrangeHRMLinkFooter' (attempt 1 of 2)
+STARTED:tests.AdminTest.verifyOrangeHRMLinkFooter
+Enter UserName Admin
+Enter Password admin123
+Click login Button
+PASSED: verifyOrangeHRMLinkFooter
+STARTED:tests.AdminTest.verifySidebarMenuItems
+Enter UserName Admin
+Enter Password admin123
+Click login Button
+PASSED: verifySidebarMenuItems
+Test Suite Finished Now
+Error generating Allure reportjava.io.IOException: Cannot run program "allure generate target/allure-results --clean -o allure-report": CreateProcess error=2, The system cannot find the file specified
+Error opening Allure reportjava.io.IOException: Cannot run program "allure open allure-report": CreateProcess error=2, The system cannot find the file specified
+Test Suite Starts Now!
+Deleted: 0306e2b3-76ae-49ff-9653-cb507daf88f0-container.json
+Deleted: 125f8f9b-7ffb-4ae3-bbcd-b706f7a6095f-container.json
+Deleted: 1464b75e-7898-48b3-abda-9980ef588c8c-container.json
+Deleted: 1ba61afb-42e3-47a6-9f34-e4ab511ea47e-container.json
+Deleted: 2027090d-503b-44cd-bf65-3a648e5c2d6a-container.json
+Deleted: 213f6852-80af-4fea-bc2d-aa2fdd97c8dd-container.json
+Deleted: 249f2992-0bca-456a-b898-8584b687776b-result.json
+Deleted: 24de7b16-1165-41f2-86de-8b7597e52554-container.json
+Deleted: 283a4d00-1b46-4df8-ab0c-178d295606a5-container.json
+Deleted: 2be9a009-5312-4312-9efe-cad8afa39b3b-container.json
+Deleted: 2fb93c2b-dc73-4ddc-9c1b-1012be4779ae-container.json
+Deleted: 3354eff3-a1b2-41a4-8471-f06214dd38e5-container.json
+Deleted: 3368e877-8bcf-4d76-b75c-5880e754d76e-container.json
+Deleted: 427e6c24-a3f4-44af-8e5c-f6db776f41e7-container.json
+Deleted: 46ab0c20-6dd1-490a-a0f8-acc5e424144f-container.json
+Deleted: 4ed8bd09-e186-41a2-9277-9cdbca8cc8b2-container.json
+Deleted: 52435948-b709-439f-9c18-4aa256ba2881-container.json
+Deleted: 5958cd90-13c4-49b9-a576-f15c05d3e0e1-result.json
+Deleted: 6379045d-2704-4309-adce-3c5d060b9120-container.json
+Deleted: 7298c4dc-f351-4bb0-accb-5e2e71f86ac2-container.json
+Deleted: 7b466dd3-9c44-462c-902b-c7227f2ec3f4-container.json
+Deleted: 7f725dc9-bdac-4f4f-a098-225cf4c58729-container.json
+Deleted: 819ef99e-c23f-4a26-9c12-4441860efc13-container.json
+Deleted: 89410661-760e-49bf-be1e-026a068ba375-container.json
+Deleted: 8c19c717-56ee-47a5-bf2a-5de0f4cfa455-container.json
+Deleted: 922bf95e-8365-4f66-a380-7dd877ef1d13-result.json
+Deleted: 949d65d9-7c51-4cad-8dfe-66982e642f63-container.json
+Deleted: 964acabf-aa92-45e3-8a38-16b4383b61b1-result.json
+Deleted: 97499bd7-4a97-43ce-acce-f964dea07bc8-container.json
+Deleted: 9aaed55c-26b6-4c7d-a2c3-d5a3d6f2d859-container.json
+Deleted: 9f9c501c-3a06-4b72-a868-c44f018475c0-container.json
+Deleted: a373b201-553f-4417-92bf-9eee489d21b4-container.json
+Deleted: a64ce282-536a-4dc6-887c-7bb415293c5c-container.json
+Deleted: ad3d9181-b2da-4310-8331-7298c4035252-container.json
+Deleted: b034e25d-365b-422a-884a-37cc6867d180-container.json
+Deleted: b2086acb-50d8-42e3-87f4-542c64cd7c13-container.json
+Deleted: b9297146-cbdb-4e02-b665-fbebaf45f252-container.json
+Deleted: ba53541e-afd3-4a2d-b419-a1baa3b4b39e-result.json
+Deleted: c289154e-78de-4307-b8ac-3c70430b5a58-result.json
+Deleted: c2b42084-8865-4c39-ad64-c1de710b4311-container.json
+Deleted: c75ceba1-afcf-4ed6-b319-e1507282bbad-container.json
+Deleted: cdccd94f-3169-4cbb-885d-0666c614968b-result.json
+Deleted: d0f51f9b-2b3c-4456-94e6-a068e80acc5c-result.json
+Deleted: d62ee6f2-da5c-49fd-919e-248ee38ac2f9-container.json
+Deleted: d79128d4-dc8d-4427-8d7a-e099c4beef9b-result.json
+Deleted: d93fb173-cc69-4c02-bc19-4b5ede965e2b-container.json
+Deleted: da401288-1e17-47e8-8c2a-f99af085f088-container.json
+Deleted: dde719fc-7491-4859-b4c8-6361c2365a31-result.json
+Deleted: e457ebef-cb0b-4d15-8144-01f981c8202a-container.json
+Deleted: ec5b67ef-5b1b-48ac-b0e9-48c6f71772c1-container.json
+Deleted: ed023959-83a5-4340-a9b3-c4dc3055efb3-container.json
+Deleted: f090d68d-0466-402a-a09b-12e07148ac34-result.json
+Deleted: f1a21cac-b3fc-4bae-bedf-39a20e8e4269-result.json
+Deleted: fa16a0ef-1ab8-47d9-b5aa-e0df30650956-result.json
+Deleted: fce92c7e-2987-4255-b2f2-7688bd527ff2-result.json
+Deleted: fe02ea01-173d-4318-be70-ba3472c63052-container.json
+STARTED:tests.AddEmployeeTest.OpenAddEmployee
+Enter UserName Admin
+Enter Password admin123
+Click login Button
+STARTED:tests.LoginTests.empltyFieldsLogin
+Enter UserName 
+Enter Password 
+Click login Button
+PASSED: empltyFieldsLogin
+STARTED:tests.PimTests.searchForExistingEmployee
+Enter UserName Admin
+Enter Password admin123
+Click login Button
+PASSED: OpenAddEmployee
+Enter in Employee Name text is Test
+Searching for employee Test
+Retrying failed test 'searchForExistingEmployee' (attempt 1 of 2)
+STARTED:tests.LoginTests.getValidUser
+Enter UserName Admin
+Enter Password admin123
+Click login Button
+PASSED: getValidUser
+STARTED:tests.AddEmployeeTest.addEmployeeWithFirstNameFieldEmpty
+Enter UserName Admin
+Enter Password admin123
+Click login Button
+STARTED:tests.PimTests.searchForExistingEmployee
+Enter UserName Admin
+Enter Password admin123
+Click login Button
+enter First Name of Employee : 
+enter Last Name of Employee : Ahmed
+Click Save Button to Add new Employee
+PASSED: addEmployeeWithFirstNameFieldEmpty
+Enter in Employee Name text is Test
+Searching for employee Test
+Search result rows: [0401
+Auto1795897635726
+Test, 0404
+Auto356f0da9
+SearchTest, 0468
+Graduation
+Tester5029, 0001
+Orange
+Test, 0382
+QAmx0uqxeje97 Tester
+Automation, 0392
+QAmx0uyooqjx1 Tester
+Automation, 0450
+QAmx0vjjeu0hd Tester
+Automation, 0462
+QAmx0vq3fmugu Tester
+Automation, 0465
+QAmx0vtmw05nb Tester
+Automation, 0313
+sww
+test, 0310
+sww
+test, Ta2475b52
+Test Automation
+Usera2475b52
+Software Engineer
+Full-Time Permanent
+Engineering, T43762676
+Test Automation
+User43762676, T9427210a
+Test Automation
+User9427210a, T81d0c179
+Test Automation
+User81d0c179, T228d8e3c
+Test Automation
+User228d8e3c
+Software Engineer
+Full-Time Permanent
+Engineering, Tb89d7d53
+Test
+Userb89d7d53, T505e503a
+Test Automation
+User505e503a, T3a2c9aaa
+Test Automation
+User3a2c9aaa
+Software Engineer
+Full-Time Permanent
+Engineering, Ta19309df
+Test Automation
+Usera19309df, Tec30595a
+Test Automation
+Userec30595a, T9f038da8
+Test Automation
+User9f038da8, T954b9a2c
+Test Automation
+User954b9a2c
+Software Engineer
+Full-Time Permanent
+Engineering, Tbf81fb5f
+Test
+Userbf81fb5f, Tbc5c63ca
+Test Automation
+Userbc5c63ca]
+PASSED: searchForExistingEmployee
+STARTED:tests.LoginTests.invalidLogin
+Enter UserName wronguser
+Enter Password 123
+Click login Button
+get message from Alert Invalid Login MSG: Invalid credentials
+PASSED: invalidLogin
+STARTED:tests.AddEmployeeTest.addNewEmployeeSuccessfully
+Enter UserName Admin
+Enter Password admin123
+Click login Button
+STARTED:tests.PimTests.searchForNonExistingEmployee
+Enter UserName Admin
+STARTED:tests.AdminTest.adminVerifyAddUserPage
+Enter UserName Admin
+Enter Password admin123
+Click login Button
+Enter Password admin123
+Click login Button
+Enter in Employee Name text is Aljhghfxx
+Searching for employee Aljhghfxx
+enter First Name of Employee : Mariam
+enter Last Name of Employee : Ali242
+Click Save Button to Add new Employee
+Click UserManagemet > Users to open Users Page
+Records Found displayed: No Records Found
+PASSED: searchForNonExistingEmployee
+Click Add in Users Page
+PASSED: adminVerifyAddUserPage
+Enter in Employee Name text is Mariam Ali242
+Searching for employee Mariam Ali242
+Records Found displayed: (149) Records Found
+PASSED: addNewEmployeeSuccessfully
+STARTED:tests.AdminTest.verifyOrangeHRMLinkFooter
+Enter UserName Admin
+Enter Password admin123
+Click login Button
+PASSED: verifyOrangeHRMLinkFooter
+STARTED:tests.AdminTest.verifySidebarMenuItems
+Enter UserName Admin
+Enter Password admin123
+Click login Button
+PASSED: verifySidebarMenuItems
+Test Suite Finished Now
+Allure report generated successfully!
+Allure report opened successfully!

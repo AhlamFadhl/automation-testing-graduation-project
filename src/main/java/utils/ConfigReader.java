@@ -12,7 +12,7 @@ public class ConfigReader {
              defaultProps = new Properties();
 
             FileInputStream file = new FileInputStream(
-                    "src/test/resources/config.properties"
+                    "src/main/resources/config.properties"
             );
             defaultProps.load(file);
             file.close();
